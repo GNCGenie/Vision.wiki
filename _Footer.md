@@ -1,1 +1,0 @@
-![Function Flow Chart](https://github.com/GNCGenie/Vision/blob/master/docs/_figures/simple_function_flow.png)
